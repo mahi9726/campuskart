@@ -14,6 +14,17 @@
         "id": 3,
         "name": "Cold Coffee",
         "price": 60
+      },
+      {
+        "id": 4,
+        "name": "burger",
+        "price": 60
+      },
+      {
+        "id": 5,
+        "name": "pizza",
+        "price": 60
       }
+
     ]
   }
