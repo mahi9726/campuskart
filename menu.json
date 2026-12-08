@@ -1,0 +1,19 @@
+{
+    "menu": [
+      {
+        "id": 1,
+        "name": "Veg Sandwich",
+        "price": 50
+      },
+      {
+        "id": 2,
+        "name": "Masala Dosa",
+        "price": 70
+      },
+      {
+        "id": 3,
+        "name": "Cold Coffee",
+        "price": 60
+      }
+    ]
+  }
